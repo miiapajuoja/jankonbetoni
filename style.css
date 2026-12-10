@@ -35,7 +35,12 @@ h2 {
   position: relative;
 }
 
-.designer {
+.ylaboxi a {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
   position: absolute;
   left: 100px;
   width: 166px;
