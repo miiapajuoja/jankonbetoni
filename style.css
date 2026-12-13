@@ -146,3 +146,25 @@ h2 {
         font-size: 28px;
     }
 }
+  .yhteystiedot-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin: 10px 0;
+        background-color: #CDEDFB;
+      
+    }
+
+    .yhteystiedot1 {
+        
+        font-size: 14px;
+        padding-left: 20px;
+        background-color: #CDEDFB;
+    }
+
+  .yhteystiedot2 {
+    
+    font-size: 14px;
+    padding-left: 20px;
+    background-color: #CDEDFB;
+  }
