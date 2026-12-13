@@ -135,11 +135,16 @@ h2 {
         min-height: 121px;
         flex-direction: column;
         padding: 15px;
+        gap: 10px;
     }
 
-    .designer {
+    .ylaboxi a {
         position: static;
+    }
+
+    .logo {
         width: 120px;
+        height: auto;
     }
 
     h1 {
