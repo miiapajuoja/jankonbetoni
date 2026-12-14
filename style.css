@@ -183,6 +183,7 @@ h2 {
 }
   section{
     flex: 3;
+    min-width: 0;
     padding: 20px;
     background-color: #CDEDFB;
     border-radius: 6px;
@@ -190,7 +191,22 @@ h2 {
   aside{
     font-size: 14px;
     flex: 1;
+    min-width: 0;
     padding: 24px;
     background-color: #CDEDFB;
     border-radius: 8px;
 }
+@media (max-width: 768px) {
+
+    .content {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    section {
+        width: 100%;
+    }
+
+    aside {
+        width: 100%;
+    }
