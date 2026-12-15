@@ -234,3 +234,22 @@ h2 {
     aside {
         width: 100%;
     }
+  
+.palveluruudukko {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 10px 0;
+}
+
+
+.palveluboxi {
+  background-color: #CDEDFB;
+  padding: 10px;
+}
+
+
+.palveluboxi ul {
+  font-size: 14px;
+  padding-left: 20px;
+}
