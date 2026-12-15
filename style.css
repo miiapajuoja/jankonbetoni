@@ -156,23 +156,47 @@ h2 {
         grid-template-columns: 1fr 1fr;
         gap: 10px;
         margin: 10px 0;
-        background-color: #CDEDFB;
+        
       
     }
 
     .yhteystiedot1 {
         
         font-size: 14px;
+        line-height: 1;
+        margin: 5px 0;
         padding-left: 20px;
+        padding-top: 10px;
         background-color: #CDEDFB;
+        
     }
 
   .yhteystiedot2 {
     
     font-size: 14px;
     padding-left: 20px;
+    line-height: 1;
+    margin: 5px 0;
+    padding-top: 10px;
     background-color: #CDEDFB;
+    
+  
   }
+
+  @media (max-width: 800px) {
+
+  .yhteystiedot-content {
+      grid-template-columns: 1fr;
+      gap: 10px;
+  }
+.yhteystiedot1 {
+  width: 100%
+}
+ .yhteystiedot2 {
+  width: 100%
+ }
+  }
+
 .content{
     font-size: 14px;  
     display: flex;
