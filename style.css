@@ -190,10 +190,10 @@ h2 {
       gap: 10px;
   }
 .yhteystiedot1 {
-  width: 100%
+  width: 100%;
 }
  .yhteystiedot2 {
-  width: 100%
+  width: 100%;
  }
   }
 
@@ -234,6 +234,7 @@ h2 {
     aside {
         width: 100%;
     }
+}
   
 .palveluruudukko {
   display: grid;
@@ -252,4 +253,9 @@ h2 {
 .palveluboxi ul {
   font-size: 14px;
   padding-left: 20px;
+}
+@media (max-width: 500px) {
+ .palveluruudukko {
+  grid-template-columns: 1fr;
+ }
 }
